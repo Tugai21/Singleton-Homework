@@ -1,0 +1,14 @@
+D:\Упражнения\Шаблони\SingletonExample\SingletonExample\bin\Debug\net9.0\SingletonExample.exe
+D:\Упражнения\Шаблони\SingletonExample\SingletonExample\bin\Debug\net9.0\SingletonExample.deps.json
+D:\Упражнения\Шаблони\SingletonExample\SingletonExample\bin\Debug\net9.0\SingletonExample.runtimeconfig.json
+D:\Упражнения\Шаблони\SingletonExample\SingletonExample\bin\Debug\net9.0\SingletonExample.dll
+D:\Упражнения\Шаблони\SingletonExample\SingletonExample\bin\Debug\net9.0\SingletonExample.pdb
+D:\Упражнения\Шаблони\SingletonExample\SingletonExample\obj\Debug\net9.0\SingletonExample.GeneratedMSBuildEditorConfig.editorconfig
+D:\Упражнения\Шаблони\SingletonExample\SingletonExample\obj\Debug\net9.0\SingletonExample.AssemblyInfoInputs.cache
+D:\Упражнения\Шаблони\SingletonExample\SingletonExample\obj\Debug\net9.0\SingletonExample.AssemblyInfo.cs
+D:\Упражнения\Шаблони\SingletonExample\SingletonExample\obj\Debug\net9.0\SingletonExample.csproj.CoreCompileInputs.cache
+D:\Упражнения\Шаблони\SingletonExample\SingletonExample\obj\Debug\net9.0\SingletonExample.dll
+D:\Упражнения\Шаблони\SingletonExample\SingletonExample\obj\Debug\net9.0\refint\SingletonExample.dll
+D:\Упражнения\Шаблони\SingletonExample\SingletonExample\obj\Debug\net9.0\SingletonExample.pdb
+D:\Упражнения\Шаблони\SingletonExample\SingletonExample\obj\Debug\net9.0\SingletonExample.genruntimeconfig.cache
+D:\Упражнения\Шаблони\SingletonExample\SingletonExample\obj\Debug\net9.0\ref\SingletonExample.dll

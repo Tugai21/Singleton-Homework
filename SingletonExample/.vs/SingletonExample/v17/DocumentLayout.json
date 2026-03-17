@@ -1,0 +1,58 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\\u0423\u043F\u0440\u0430\u0436\u043D\u0435\u043D\u0438\u044F\\\u0428\u0430\u0431\u043B\u043E\u043D\u0438\\SingletonExample\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E443664E-34CE-4F3B-A78A-A6C3D7E3ED54}|SingletonExample\\SingletonExample.csproj|d:\\\u0443\u043F\u0440\u0430\u0436\u043D\u0435\u043D\u0438\u044F\\\u0448\u0430\u0431\u043B\u043E\u043D\u0438\\singletonexample\\singletonexample\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E443664E-34CE-4F3B-A78A-A6C3D7E3ED54}|SingletonExample\\SingletonExample.csproj|solutionrelative:singletonexample\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E443664E-34CE-4F3B-A78A-A6C3D7E3ED54}|SingletonExample\\SingletonExample.csproj|d:\\\u0443\u043F\u0440\u0430\u0436\u043D\u0435\u043D\u0438\u044F\\\u0448\u0430\u0431\u043B\u043E\u043D\u0438\\singletonexample\\singletonexample\\gamemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E443664E-34CE-4F3B-A78A-A6C3D7E3ED54}|SingletonExample\\SingletonExample.csproj|solutionrelative:singletonexample\\gamemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "GameManager.cs",
+              "DocumentMoniker": "D:\\\u0423\u043F\u0440\u0430\u0436\u043D\u0435\u043D\u0438\u044F\\\u0428\u0430\u0431\u043B\u043E\u043D\u0438\\SingletonExample\\SingletonExample\\GameManager.cs",
+              "RelativeDocumentMoniker": "SingletonExample\\GameManager.cs",
+              "ToolTip": "D:\\\u0423\u043F\u0440\u0430\u0436\u043D\u0435\u043D\u0438\u044F\\\u0428\u0430\u0431\u043B\u043E\u043D\u0438\\SingletonExample\\SingletonExample\\GameManager.cs",
+              "RelativeToolTip": "SingletonExample\\GameManager.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABoAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T13:22:12.278Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\\u0423\u043F\u0440\u0430\u0436\u043D\u0435\u043D\u0438\u044F\\\u0428\u0430\u0431\u043B\u043E\u043D\u0438\\SingletonExample\\SingletonExample\\Program.cs",
+              "RelativeDocumentMoniker": "SingletonExample\\Program.cs",
+              "ToolTip": "D:\\\u0423\u043F\u0440\u0430\u0436\u043D\u0435\u043D\u0438\u044F\\\u0428\u0430\u0431\u043B\u043E\u043D\u0438\\SingletonExample\\SingletonExample\\Program.cs",
+              "RelativeToolTip": "SingletonExample\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T13:21:13.172Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
